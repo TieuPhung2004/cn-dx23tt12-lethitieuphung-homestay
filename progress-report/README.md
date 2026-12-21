@@ -9,7 +9,7 @@ Thư mục này lưu các báo cáo tiến độ hàng tuần (`tuan-01.md`, `tu
 
 - **Sinh viên**: Lê Thị Tiểu Phụng
 - **Đề tài**: Website giới thiệu và đặt phòng Homestay (Homestay TV)
-- **GVHD**: [Điền tên GVHD]
+- **GVHD**: TS. Nguyễn Nhứt Lam
 
 ## 1. Công việc đã hoàn thành trong tuần
 - ...
