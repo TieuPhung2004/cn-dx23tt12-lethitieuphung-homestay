@@ -1,0 +1,20 @@
+# Dependencies & build
+node_modules/
+vendor/
+.venv/
+__pycache__/
+dist/
+build/
+
+# Environment & secrets (KHÔNG commit lên GitHub)
+.env
+.env.local
+*.key
+*.pem
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
