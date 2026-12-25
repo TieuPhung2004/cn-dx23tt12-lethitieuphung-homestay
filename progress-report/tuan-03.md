@@ -10,3 +10,8 @@ Lê Thị Tiểu Phụng · DX23TT12 · Homestay TV
 ## Bước tiếp theo
 
 Hiển thị báo giá khi khách chọn ngày và kiểm tra phòng trống trước khi tiếp nhận đơn.
+
+## Cập nhật ngày 25/12/2026
+
+- [`scr/kiem_tra_lich.php`](../scr/kiem_tra_lich.php) — Viết hàm kiểm tra trùng khoảng ngày lưu trú `[nhan, tra)`, kiểm tra phòng trống theo danh sách đơn hiện có (bỏ qua đơn đã hủy, cho phép nhận phòng đúng ngày khách trước trả phòng) và sinh mã đặt phòng `HSTV-YYYYMMDD-XXXX`.
+- [`setup/vi_du_kiem_tra_lich.php`](../setup/vi_du_kiem_tra_lich.php) — Kiểm thử chặn lịch trùng, đặt phòng sát ngày check-out và kiểm tra định dạng mã đặt phòng.
