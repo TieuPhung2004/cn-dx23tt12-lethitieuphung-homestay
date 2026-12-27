@@ -14,8 +14,9 @@ Dùng PHP 8 trở lên. Mở terminal tại thư mục gốc của dự án rồ
 ```sh
 php setup/vi_du_dat_phong.php
 php setup/vi_du_kiem_tra_lich.php
+php setup/vi_du_loc_phong.php
 ```
 
-Ví dụ thứ nhất tính số đêm và tổng tiền phòng dự kiến (3 đêm qua năm mới với giá 450.000 đ/đêm là 1.350.000 đ) kèm các ca lỗi ngày và giá. Ví dụ thứ hai kiểm tra trùng lịch lưu trú, bỏ qua đơn đã hủy và sinh mã đặt phòng `HSTV-YYYYMMDD-XXXX`.
+Ba ví dụ kiểm tra tính tiền phòng, chặn trùng lịch lưu trú / sinh mã `HSTV-YYYYMMDD-XXXX`, và lọc danh sách phòng trống theo sức chứa, khoảng giá và ngày đặt.
 
-Xem [tính tiền phòng](scr/tien_phong.php), [kiểm tra lịch trống](scr/kiem_tra_lich.php), [ví dụ đặt phòng](setup/vi_du_dat_phong.php), [ví dụ kiểm tra lịch](setup/vi_du_kiem_tra_lich.php) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).
+Xem [tính tiền phòng](scr/tien_phong.php), [kiểm tra lịch trống](scr/kiem_tra_lich.php), [lọc phòng](scr/loc_phong.php) và [báo cáo tiến độ tuần 3](progress-report/tuan-03.md).
