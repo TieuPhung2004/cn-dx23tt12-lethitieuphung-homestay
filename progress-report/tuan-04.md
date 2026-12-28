@@ -7,3 +7,4 @@ Le Thi Tieu Phung · DX23TT12
 - **28/12/2026:** Thêm bộ giao diện CSS responsive và JavaScript cho Homestay TV (2 tệp).
 - **28/12/2026:** Xây dựng cấu hình kết nối PDO MySQL Auto-Setup và phiên đăng nhập (4 tệp).
 - **28/12/2026:** Bổ sung bộ hình minh họa SVG cục bộ cho các hạng phòng Homestay TV (9 tệp).
+- **28/12/2026:** Xây dựng tầng Model xử lý phòng, tiện ích, đơn đặt phòng và liên hệ (5 tệp).
