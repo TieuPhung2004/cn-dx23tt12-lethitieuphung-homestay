@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Phòng Đôi Ban Công Vườn Dừa">
+  <rect width="640" height="400" fill="#fdfbf7"/>
+  <rect x="0" y="282" width="640" height="118" fill="#dfd1bc"/>
+  <!-- Balcony glass door -->
+  <rect x="420" y="42" width="175" height="236" rx="8" fill="#bae6fd" stroke="#78350f" stroke-width="7"/>
+  <path d="M425 225 Q475 185 520 212 T590 200 L590 274 L425 274 Z" fill="#22c55e"/>
+  <circle cx="550" cy="86" r="20" fill="#fde047"/>
+  <line x1="507" y1="42" x2="507" y2="278" stroke="#78350f" stroke-width="4"/>
+  <!-- Wall art -->
+  <rect x="135" y="65" width="120" height="72" rx="6" fill="#e6f6f3" stroke="#0f766e" stroke-width="4"/>
+  <circle cx="170" cy="96" r="14" fill="#fbbf24"/>
+  <path d="M142 132 L185 95 L220 122 L248 102 L248 132 Z" fill="#15803d"/>
+  <!-- Queen Bed -->
+  <rect x="75" y="158" width="285" height="46" rx="10" fill="#78350f"/>
+  <rect x="65" y="196" width="305" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="92" y="176" width="115" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="223" y="176" width="115" height="36" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="65" y="232" width="305" height="68" rx="10" fill="#0f766e"/>
+  <rect x="65" y="294" width="305" height="16" rx="4" fill="#92400e"/>
+  <!-- Bedside lamps -->
+  <rect x="26" y="235" width="32" height="58" rx="4" fill="#b45309"/>
+  <circle cx="42" cy="218" r="13" fill="#fde68a"/>
+  <rect x="24" y="344" width="270" height="34" rx="17" fill="#0f766e"/>
+  <text x="159" y="366" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Phòng Đôi Ban Công Vườn · 28m²</text>
+</svg>

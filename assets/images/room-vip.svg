@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Phòng Gác Mái Ngắm Vườn VIP">
+  <rect width="640" height="400" fill="#fcfaf6"/>
+  <!-- Sloped timber roof ceiling -->
+  <polygon points="0,0 320,0 0,135" fill="#92400e"/>
+  <polygon points="640,0 320,0 640,135" fill="#78350f"/>
+  <rect x="0" y="295" width="640" height="105" fill="#dfd0b8"/>
+  <!-- Mezzanine Loft Level -->
+  <rect x="330" y="156" width="280" height="14" rx="3" fill="#78350f"/>
+  <!-- Loft Mattress -->
+  <rect x="385" y="114" width="195" height="42" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="385" y="132" width="195" height="24" rx="6" fill="#0f766e"/>
+  <rect x="520" y="102" width="46" height="18" rx="6" fill="#fef3c7"/>
+  <!-- Loft Ladder -->
+  <g stroke="#92400e" stroke-width="6" stroke-linecap="round">
+    <line x1="352" y1="158" x2="318" y2="296"/>
+    <line x1="386" y1="158" x2="352" y2="296"/>
+    <line x1="344" y1="190" x2="378" y2="190"/>
+    <line x1="336" y1="224" x2="370" y2="224"/>
+    <line x1="328" y1="258" x2="362" y2="258"/>
+  </g>
+  <!-- Panoramic tall window -->
+  <rect x="46" y="115" width="165" height="170" rx="8" fill="#bae6fd" stroke="#78350f" stroke-width="6"/>
+  <path d="M52 245 Q110 212 160 235 T205 225 L205 280 L52 280 Z" fill="#16a34a"/>
+  <!-- Lower King Bed / Lounge -->
+  <rect x="405" y="220" width="200" height="82" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="405" y="248" width="200" height="54" rx="10" fill="#d97706"/>
+  <!-- Hanging Edison bulb -->
+  <line x1="275" y1="18" x2="275" y2="95" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="275" cy="104" r="12" fill="#fde047"/>
+  <rect x="24" y="344" width="275" height="34" rx="17" fill="#0f766e"/>
+  <text x="161" y="366" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Phòng Gác Mái Ngắm Vườn VIP · 48m²</text>
+</svg>

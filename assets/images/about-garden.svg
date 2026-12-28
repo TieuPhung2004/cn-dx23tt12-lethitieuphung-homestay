@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Sân vườn BBQ và góc trà chiều Homestay TV">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#bgGrad)"/>
+  <rect x="0" y="310" width="720" height="170" fill="#4ade80"/>
+  <!-- Wooden pergola -->
+  <rect x="130" y="120" width="460" height="18" rx="4" fill="#92400e"/>
+  <rect x="155" y="138" width="16" height="190" fill="#78350f"/>
+  <rect x="549" y="138" width="16" height="190" fill="#78350f"/>
+  <!-- Hanging vines & lanterns -->
+  <path d="M170 138 Q360 175 550 138" fill="none" stroke="#15803d" stroke-width="6"/>
+  <g fill="#f59e0b">
+    <circle cx="240" cy="162" r="10"/><circle cx="320" cy="172" r="10"/>
+    <circle cx="400" cy="172" r="10"/><circle cx="480" cy="162" r="10"/>
+  </g>
+  <!-- Tea & BBQ table -->
+  <rect x="260" y="285" width="200" height="14" rx="4" fill="#b45309"/>
+  <rect x="280" y="299" width="12" height="58" fill="#78350f"/>
+  <rect x="428" y="299" width="12" height="58" fill="#78350f"/>
+  <!-- Chairs -->
+  <rect x="210" y="275" width="38" height="10" rx="3" fill="#0f766e"/>
+  <rect x="218" y="285" width="8" height="65" fill="#115e59"/>
+  <rect x="472" y="275" width="38" height="10" rx="3" fill="#0f766e"/>
+  <rect x="494" y="285" width="8" height="65" fill="#115e59"/>
+  <!-- Teapot & cups -->
+  <circle cx="355" cy="272" r="14" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <rect x="315" y="271" width="16" height="14" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="392" y="271" width="16" height="14" rx="3" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <!-- Bushes & flowers -->
+  <g fill="#16a34a">
+    <circle cx="80" cy="340" r="46"/><circle cx="125" cy="355" r="34"/>
+    <circle cx="640" cy="345" r="48"/><circle cx="595" cy="360" r="32"/>
+  </g>
+  <g fill="#f97316">
+    <circle cx="72" cy="332" r="7"/><circle cx="102" cy="346" r="6"/>
+    <circle cx="635" cy="336" r="7"/><circle cx="605" cy="352" r="6"/>
+  </g>
+  <rect x="190" y="400" width="340" height="44" rx="22" fill="#0f766e"/>
+  <text x="360" y="427" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Sân vườn nhiệt đới · BBQ &amp; Trà chiều</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" role="img" aria-label="Sơ đồ vị trí Homestay TV tại TP. Trà Vinh">
+  <rect width="720" height="440" fill="#eef7f4"/>
+  <!-- River / Ao Ba Om water -->
+  <rect x="46" y="42" width="175" height="96" rx="22" fill="#7dd3fc" stroke="#0284c7" stroke-width="3"/>
+  <text x="134" y="95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">Ao Bà Om</text>
+  <text x="134" y="114" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0369a1">Cách 2.5 km (5 phút)</text>
+  <!-- Main Roads -->
+  <path d="M0 240 L720 240" stroke="#ffffff" stroke-width="26"/>
+  <path d="M0 240 L720 240" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M360 0 L360 440" stroke="#ffffff" stroke-width="22"/>
+  <path d="M360 0 L360 440" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M134 138 L134 240" stroke="#ffffff" stroke-width="14"/>
+  <!-- Street labels -->
+  <text x="530" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Đường Nguyễn Thiện Thành</text>
+  <text x="374" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Đường Đồng Khởi</text>
+  <!-- Landmarks -->
+  <rect x="455" y="115" width="195" height="66" rx="12" fill="#ffffff" stroke="#99d5cc" stroke-width="2"/>
+  <text x="552" y="143" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Đại học Trà Vinh</text>
+  <text x="552" y="164" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Cách 400 m (đi bộ 5 phút)</text>
+
+  <rect x="480" y="305" width="185" height="64" rx="12" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <text x="572" y="333" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309">Chợ Trung Tâm Trà Vinh</text>
+  <text x="572" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Cách 2.0 km · Ẩm thực đặc sản</text>
+
+  <rect x="55" y="305" width="185" height="64" rx="12" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/>
+  <text x="147" y="333" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#15803d">Chùa Áng &amp; Bảo tàng</text>
+  <text x="147" y="353" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">Cách 2.7 km</text>
+
+  <!-- Pin Homestay TV -->
+  <circle cx="360" cy="240" r="38" fill="#0f766e" opacity="0.18"/>
+  <path d="M360 182 C336 182 318 200 318 224 C318 256 360 294 360 294 C360 294 402 256 402 224 C402 200 384 182 360 182 Z" fill="#0f766e" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="360" cy="222" r="14" fill="#fbbf24"/>
+  <rect x="245" y="310" width="230" height="44" rx="10" fill="#0f2e2b"/>
+  <text x="360" y="337" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">HOMESTAY TV · 126 Nguyễn Thiện Thành</text>
+</svg>
