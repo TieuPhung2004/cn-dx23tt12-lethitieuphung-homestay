@@ -9,3 +9,4 @@ Le Thi Tieu Phung · DX23TT12
 - **28/12/2026:** Bổ sung bộ hình minh họa SVG cục bộ cho các hạng phòng Homestay TV (9 tệp).
 - **28/12/2026:** Xây dựng tầng Model xử lý phòng, tiện ích, đơn đặt phòng và liên hệ (5 tệp).
 - **29/12/2026:** Xây dựng các Controller phía khách hàng và bộ định tuyến trang chủ (5 tệp).
+- **30/12/2026:** Hoàn thiện giao diện trang chủ, danh sách phòng và chi tiết phòng (5 tệp).
