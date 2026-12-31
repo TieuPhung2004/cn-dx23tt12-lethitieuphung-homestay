@@ -26,6 +26,8 @@ function getDB(): PDO
         $check = $pdo->query("SHOW TABLES LIKE 'rooms'")->fetch();
         if (!$check) {
             runAutoSetup($pdo);
+        } else {
+            ensureDemoPasswordsHashed($pdo);
         }
         return $pdo;
     } catch (PDOException $e) {
@@ -61,9 +63,6 @@ function splitSqlStatements(string $sql): array
         if ($trimmed === '' || strpos($trimmed, '--') === 0) {
             continue;
         }
-        if (stripos($trimmed, 'CREATE DATABASE') === 0 || stripos($trimmed, 'USE ') === 0) {
-            continue;
-        }
         $filtered[] = $line;
     }
 
@@ -88,7 +87,11 @@ function splitSqlStatements(string $sql): array
 
         if ($char === ';' && !$inSingleQuote) {
             $stmt = trim($buffer);
-            if ($stmt !== '') {
+            if (
+                $stmt !== '' &&
+                stripos($stmt, 'CREATE DATABASE') !== 0 &&
+                stripos($stmt, 'USE ') !== 0
+            ) {
                 $statements[] = $stmt;
             }
             $buffer = '';
@@ -98,11 +101,31 @@ function splitSqlStatements(string $sql): array
     }
 
     $remaining = trim($buffer);
-    if ($remaining !== '') {
+    if (
+        $remaining !== '' &&
+        stripos($remaining, 'CREATE DATABASE') !== 0 &&
+        stripos($remaining, 'USE ') !== 0
+    ) {
         $statements[] = $remaining;
     }
 
     return $statements;
+}
+
+function ensureDemoPasswordsHashed(PDO $pdo): void
+{
+    try {
+        $adminHash = password_hash('admin123', PASSWORD_DEFAULT);
+        $staffHash = password_hash('123456', PASSWORD_DEFAULT);
+
+        $stmtAdmin = $pdo->prepare("UPDATE users SET password_hash = ? WHERE password_hash = 'DEMO_HASH_ADMIN123'");
+        $stmtAdmin->execute([$adminHash]);
+
+        $stmtStaff = $pdo->prepare("UPDATE users SET password_hash = ? WHERE password_hash = 'DEMO_HASH_123456'");
+        $stmtStaff->execute([$staffHash]);
+    } catch (PDOException $e) {
+        // Bỏ qua nếu bảng users chưa tồn tại
+    }
 }
 
 function runAutoSetup(PDO $pdo): void
@@ -122,15 +145,7 @@ function runAutoSetup(PDO $pdo): void
         $pdo->exec($stmt);
     }
 
-    // Mã hóa mật khẩu chuẩn PHP cho tài khoản Demo ngay khi khởi tạo
-    $adminHash = password_hash('admin123', PASSWORD_DEFAULT);
-    $staffHash = password_hash('123456', PASSWORD_DEFAULT);
-
-    $stmtAdmin = $pdo->prepare("UPDATE users SET password_hash = ? WHERE password_hash = 'DEMO_HASH_ADMIN123'");
-    $stmtAdmin->execute([$adminHash]);
-
-    $stmtStaff = $pdo->prepare("UPDATE users SET password_hash = ? WHERE password_hash = 'DEMO_HASH_123456'");
-    $stmtStaff->execute([$staffHash]);
+    ensureDemoPasswordsHashed($pdo);
 }
 
 function renderDbErrorPage(string $detail): void
