@@ -12,3 +12,4 @@ Le Thi Tieu Phung · DX23TT12
 - **30/12/2026:** Hoàn thiện giao diện trang chủ, danh sách phòng và chi tiết phòng (5 tệp).
 - **30/12/2026:** Hoàn thiện giao diện đặt phòng trực tuyến, tra cứu đơn và liên hệ (4 tệp).
 - **31/12/2026:** Xây dựng trang đăng nhập và bảng điều khiển quản trị Homestay TV (4 tệp).
+- **01/01/2027:** Hoàn thiện các màn hình quản lý phòng, tiện ích, đơn đặt phòng và liên hệ (4 tệp).
