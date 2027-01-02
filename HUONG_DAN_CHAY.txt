@@ -1,0 +1,39 @@
+======================================================================
+HƯỚNG DẪN CHẠY WEBSITE GIỚI THIỆU VÀ ĐẶT PHÒNG HOMESTAY (HOMESTAY TV)
+Sinh viên thực hiện: Lê Thị Tiểu Phụng - MSSV: 170123770 - Lớp: DX23TT12
+GVHD: TS. Nguyễn Nhứt Lam - Trường Đại học Trà Vinh
+======================================================================
+
+--- 1. KHỞI ĐỘNG NHANH 1-CLICK (KHUYÊN DÙNG) ---
+- Nhấn đúp chuột vào file:  CHAY_WEB.bat
+- Script tự động kiểm tra XAMPP (nếu máy chưa có sẽ hỗ trợ cài đặt),
+  đồng bộ mã nguồn vào C:\xampp\htdocs\homestay, bật Apache & MySQL
+  và tự động mở trình duyệt tại:  http://localhost/homestay
+- Lần đầu mở web, file config/database.php TỰ ĐỘNG tạo CSDL
+  `homestay_tv_db`, tạo đủ 6 bảng và nạp sẵn dữ liệu mẫu tiếng Việt
+  (KHÔNG cần mở phpMyAdmin import tay).
+
+--- 2. CHẠY THỦ CÔNG (NẾU MUỐN) ---
+1. Copy thư mục `homestay` vào `C:\xampp\htdocs\homestay`.
+2. Mở XAMPP Control Panel, bấm Start cả Apache và MySQL.
+3. Mở trình duyệt vào:  http://localhost/homestay
+   (File SQL chuẩn để xem/nộp báo cáo nằm sẵn tại: setup\homestay_db.sql).
+
+--- 3. TẮT WEB KHI DÙNG XONG ---
+- Nhấn đúp file:  TAT_WEB.bat  để tắt gọn Apache và MySQL.
+
+--- 4. TÀI KHOẢN DEMO QUẢN TRỊ (ADMIN) ---
+Truy cập mục "Đăng nhập Admin" trên thanh menu (hoặc ?page=admin_login).
+Trên màn hình đăng nhập có sẵn nút "Điền nhanh" 1-Click:
+  1. Quản trị viên (Admin) : admin@homestaytv.vn (hoặc admin) / admin123
+  2. Lễ tân (Staff)        : letan@homestaytv.vn (hoặc letan) / 123456
+
+--- 5. MÃ ĐẶT PHÒNG MẪU ĐỂ THỬ TRA CỨU ---
+  - HSTV-20261220-1001  (Đã xác nhận - SĐT: 0912345678)
+  - HSTV-20261221-1002  (Đã xác nhận - SĐT: 0987654321)
+  - HSTV-20261222-1003  (Chờ xác nhận - SĐT: 0909888777)
+
+--- GHI CHÚ ---
+- Website hoạt động 100% offline, không phụ thuộc CDN hay mạng Internet.
+- Công thức tính số đêm & tiền phòng tích hợp trực tiếp từ scr/tien_phong.php.
+======================================================================
